@@ -1,0 +1,25 @@
+[package]
+name = "anothergame"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "anothergame"
+path = "main.rs"
+
+[lib]
+name = "anothergame"
+path = "lib.rs"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "anothergame_bench"
+harness = false
+
+[profile.release]
+opt-level       = 3
+lto             = true
+codegen-units   = 1
+panic           = "abort"

@@ -1,0 +1,10 @@
+C:\Users\Ani Gabrielyan\Desktop\Deliverables\anothergame\target\debug\deps\autocfg-f3ac1f7c5d96b5a2.d: C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\lib.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\error.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\rustc.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\version.rs
+
+C:\Users\Ani Gabrielyan\Desktop\Deliverables\anothergame\target\debug\deps\libautocfg-f3ac1f7c5d96b5a2.rlib: C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\lib.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\error.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\rustc.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\version.rs
+
+C:\Users\Ani Gabrielyan\Desktop\Deliverables\anothergame\target\debug\deps\libautocfg-f3ac1f7c5d96b5a2.rmeta: C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\lib.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\error.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\rustc.rs C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\version.rs
+
+C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\lib.rs:
+C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\error.rs:
+C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\rustc.rs:
+C:\Users\Ani\ Gabrielyan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.1\src\version.rs:
